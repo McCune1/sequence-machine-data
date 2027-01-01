@@ -1,0 +1,293 @@
+definition	status	n	lean_gives	oeis_name_gives	cause	formula	oeis_name
+A001766.P5829202588675829785	conjectured	19683	6778308875544	3389154437772	through A060594	A000056(n+1)/A014963(A060594(n+1))	Index of (the image of) the modular group Gamma(n) in PSL_2(Z).
+A004611.P11928257504915027012	conjectured	1608	16831	16807	through A319691	record[(n+1)*A319691(n+1)]	Divisible only by primes congruent to 1 mod 3.
+A007971.P3280594718535611421	conjectured	5039	247715049495...168841715089 (2398 digits)	149072974536...458765838674 (2399 digits)	through A168055	A168055(n)%(3*(a(n-1)+a(n-2))) with a(0)=0, a(1)=1	INVERTi transform of central trinomial coefficients (A002426).
+A008904.P9528914656138212503	conjectured	375	7	2	own formula	A000030(A251984(4*n*a(n-1))) with a(0)=1, a(1)=1	a(n) is the final nonzero digit of n!.
+A014214.P4962312295054798132	conjectured	559	427573971622...425725815739 (110 digits)	427573971622...425725815740 (110 digits)	own formula	floor(atan(A017755(n))^n)	a(n) = floor((Pi/2)^n).
+A014419.P703278041280522236	conjectured	132	253	243	own formula	eq[1, val(A270205(3+n), 9)]	Write n in base of Catalan numbers, then interpret as if written in base 3.
+A015052.P7462831031410711660	conjectured	65536	8	16	own formula	A053166((n+1)/A053164(n+1))	a(n) is the smallest positive integer m such that m^5 is divisible by n.
+A015053.P4827127100965105456	conjectured	524288	8	16	through A015052	A015052(A053143(n+1)/A015052(n+1))	Smallest positive integer for which n divides a(n)^6.
+A015582.P4544543660661680013	conjectured	110	0	1	through A257588	C(A049084(A007318(n)), A257588(n))	Inverse of 1573rd cyclotomic polynomial.
+A015915.P7648696316371349775	conjectured	2358	218993	218984	own formula	A005408(eq[A054024(2*n+1), A054024(2*n+9)])	Numbers k such that sigma(k) + 8 = sigma(k+8).
+A023524.P12284939136859461752	conjectured	18206	13	3	own formula	∑{e}[A023523(1+n), gcd(11, #)]	Number of distinct prime divisors of prime(n)*prime(n-1) + 1.
+A026310.P5446918221003407911	conjectured	13133	26265	26264	own formula	lt[cos(5-n), 0]	sin(n) > cos(n+1).
+A026312.P7599095226989559161	conjectured	13133	26264	26268	own formula	lt[0, cos(5-n)]	n-th nonnegative integer k satisfying cos(k) > sin(k+1).
+A026314.P14845760068900750612	conjectured	11871	29264	29262	own formula	lt[exp(cos(sin(n+1))), 2]	a(n) = n-th nonnegative integer k satisfying |cos(k)*cos(k+2)| > (cos(k+1))^2.
+A027925.P13465229352086100905	conjectured	262	311	312	own formula	A172471(∑[A001953(n)+1])	a(n) = least k such that E{1,2,...,k} >= 1^3 + 2^3 + ... + n^3, where E = 2nd elementary symmetric function.
+A028901.P17639925628852123829	conjectured	190	88	90	own formula	A054899(n)+A081599(A054899(n))+A028897(A051022(n))	Map n = Sum c_i*10^i to a(n) = Sum c_i*6^i.
+A029921.P10660007710439231407	conjectured	96	155	154	through A085270	A085270(2*n)-A085270(n)	Convert n from miles to kilometers (km).
+A029922.P2101337220796971716	conjectured	445	276	277	own formula	fp[log(A037522(n+1))]	Convert n from kilometers (km) to miles.
+A035195.P607827720367906070	conjectured	10557	3	16	own formula	∑{d}[n+1, #^6]%13	Coefficients in expansion of Dirichlet series Product_p (1-(Kronecker(m,p)+1)*p^(-s)+Kronecker(m,p)*p^(-2s))^(-1) for m = 13.
+A036456.P315112515821829930	conjectured	17063	55442	55440	own formula	eq[3, A000005(a(A000005(n)))] with a(0)=4, a(1)=1, a(2)=1, a(3)=12	Numbers k for which exactly 4 applications of A000005 are needed to reach 2.
+A037911.P10074299901478555080	conjectured	65	0	2	through A037912	A037912(A037477(1+n))	Number of i such that |d(i) - d(i-1)| = 1, where Sum_{i=0..m} d(i)*8^i is the base-8 representation of n.
+A037912.P11160266924684091222	conjectured	82	0	2	through A037913	A037913(A007095(1+n))	Number of i such that |d(i) - d(i-1)| = 1, where Sum_{i=0..m} d(i)*9^i is the base-9 representation of n.
+A037913.P14316961981388322772	conjectured	101	0	2	own formula	val(A143051((n+1)²), 11)	Number of i such that |d(i) - d(i-1)| = 1, where Sum_{i=0..m} d(i)*10^i is the base-10 representation of n.
+A039708.P11360430142285474761	conjectured	179	101	100	own formula	A095861(∑[A056847(n)+A000934(n)])	a(n) = min{m: Sum_{x=0..m} binomial(n,x) >= 0.95*2^n}.
+A040115.P18270072698268688053	conjectured	100	1	10	own formula	A037904(A000007(n²)+n)	Concatenate absolute values of differences between adjacent digits of n.
+A043290.P10258835075994519670	conjectured	256	1	2	own formula	val(A309002(n+1), 17)!	Maximum run length in the base-16 representation of n.
+A043535.P3120290031313776565	conjectured	4681	3	1	own formula	A043536(A037477(n+1))	Number of distinct base-8 digits of n.
+A043562.P14669916925160096721	conjectured	101	2	3	through A040115	A055640(A040115(n))+1	Number of runs in base-10 representation of n.
+A043568.P3323446372025203777	conjectured	256	1	2	own formula	A040000(A217558(n)%A028310(n))	Number of runs in base-16 representation of n.
+A043675.P7425814826625443261	conjectured	226	271	256	through A043568	eq[2, A043568(n)]	Numbers whose base-16 representation has exactly 2 runs.
+A043705.P585099439172622791	conjectured	226	271	256	through A043568	lt[3, n*col(A043568(n))+1]	Numbers whose base-16 representation has an even number of runs.
+A043740.P5653825656500769311	conjectured	4181	21888	21845	own formula	eq[gcd(2, n)², A069010(n)]	Numbers whose number of runs in the base-2 representation is congruent to 1 mod 7.
+A045058.P2402741709452580919	conjectured	626	32810	32821	own formula	filter[A043336(1+n), A064990(A338854(#))]	Numbers whose base-4 representation contains exactly four 0's and one 2.
+A045397.P12862874019457287744	conjectured	13280	306667	306689	own formula	∪[∑[n*∏[3*n+1]]+7, A045409(n+1)]	Primes congruent to {0, 3, 4, 5} mod 7.
+A045547.P2896272397358188517	conjectured	95	376	375	through A008904	eq[2, A008904(n)]	Numbers whose factorial has '2' as its final nonzero digit.
+A045548.P12713011086801001099	conjectured	157	634	629	through A008904	eq[4, A374015(n)]	Numbers whose factorial has '4' as its final nonzero digit.
+A045549.P5960697930299721394	conjectured	160	627	625	through A008904	eq[1, A374015(n+2)]+2	Numbers whose factorial has '6' as its final nonzero digit.
+A045550.P10362698429326084456	conjectured	90	375	379	through A008904	lt[6, A008904(n)]	Numbers whose factorial has '8' as its final nonzero digit.
+A046073.P10200195514330048430	conditional	19683	1312	6561	through A060594	A000010(n+1)/A060594(n+1)	Number of squares in multiplicative group modulo n.
+A049697.P8461540125229909495	conjectured	5039	15442159	15442160	own formula	A049633(n)-A036453(n+1)	a(n)=T(n,n+1), array T as in A049695.
+A049698.P2174958753758549193	conjectured	12599	96525610	96525611	own formula	A049634(n)-A036453(n+1)	a(n) = T(n,n+2), array T as in A049695.
+A049872.P16581062057459751702	conjectured	120	10000	1000	own formula	∪[A289207(A051022(n)+2)+2, A051022(n)]	Integers in base 12, written using 2 decimal digits (00, 01, 02, ...,09, 10, 11) to represent base-12 "digits".
+A050361.P4609984906141832222	conjectured	32768	26	27	own formula	∏{e}[n+1, A347586(#)]	Number of factorizations into distinct prime powers greater than 1.
+A052038.P8033023651098175765	conjectured	10001	0	9	own formula	A000030(A033422(1+n))	First nonzero digit in the decimal expansion of 1/n.
+A053392.P13449363349587833560	conjectured	100	1	10	own formula	A062329(A051022(n))	a(n) is the concatenation of the sums of every pair of consecutive digits of n (with a(n) = 0 for 0 <= n <= 9).
+A053790.P15585571080039862448	conjectured	14081	2314144140	1157072070	through A102863	record[A007504(n+3)*A102863(n+3)]	Composite numbers arising as sum of first k primes.
+A054055.P9530533000838630807	conjectured	100000000	-8	1	own formula	∑{digits}[∑{digits}[n, 10^#]+1, 1-#]+∑{digits}[n, 10^#]%9	Maximum digit in the decimal expansion of n.
+A056142.P638140004868031470	conjectured	100	10010	100101	own formula	A059995(A275238(n))	Concatenate n, floor[n/10], floor[n/100] ... (but do not continue if floor[.]=0).
+A060420.P6135912024622673130	conjectured	10545	2	1	own formula	val(∑{digits}[Δ[A007504(n)], 5^#], 5)	Least decimal digit in n-th prime.
+A060594.P8189622413044301589	conjectured	19683	10	2	through A114643	∑{d}[1+n, A114643(#)]	Number of solutions to x^2 == 1 (mod n), that is, square roots of unity modulo n.
+A061389.P4695000601348922787	conjectured	32768	17	9	own formula	∏{e}[n+1, A214288(#)]	Number of (1+phi)-divisors of n.
+A061870.P8822362641979285632	conjectured	3933	30909	31010	own formula	∩[A054684(n+1), A175885(n+1)]	Numbers such that |first digit - second digit + third digit - fourth digit ...| = 1.
+A062005.P9930385547503265020	conjectured	13643	19874	19875	own formula	floor(n*(2-44/81))	Floor of arithmetic-geometric mean of n and 2n.
+A064372.P556679171329570331	conjectured	30030	8	6	own formula	A000005(A000005(∑{e}[n+1, A001221(#)!]!))	Additive function a(n) defined by the recursive formula a(1)=1 and a(p^k)=a(k) for any prime p.
+A064718.P6226458648572987889	conjectured	2547	7277	7276	own formula	A057359(A016825(n)-1)+2	A Beatty sequence for 2^i + 2^-i where i = sqrt(-1).
+A064720.P14462698037988331331	conjectured	151	317	316	own formula	A160542(n+1)+A002260(∑[n+1])	A Beatty sequence for 3^i + 3^-i + 1.
+A064997.P7944663439960374129	conjectured	967	2079	2078	own formula	A002266(A008587(2*(n+1))+A002265(3*n+2))	A Beatty sequence: [Pi^2 -8].
+A066298.P6599813564015518804	conjectured	102	16	4	own formula	(A178500(n+1)*A178500(A061601(n)))%(n+1)	a(n) = googol (mod n).
+A067028.P13282164833693270985	conjectured	17435	65548	65536	own formula	eq[1, A106511(a(A001222(n)))] with a(0)=8	Numbers with a composite number of prime factors (counted with multiplicity).
+A069939.P18126383617781730835	conjectured	111	9	10	own formula	∑{digits}[n, #²]*A007953(A051022(n))	a(n) = (1/3!)*((Sum of digits of n)^3 + 3*(Sum of digits of n)*(Sum of digits^2 of n) + 2*(Sum of digits^3 of n)).
+A072994.P17924656576761691658	conjectured	114	36	12	own formula	gcd(∏{p}[n+1, (n+1)/#], A003557((n+1)*∏{p}[n+1, #-1]))	Number of solutions to x^n==1 (mod n), 1<=x<=n.
+A075524.P6480911855679168877	conjectured	9679	493077	493039	own formula	record[A074591(A075520(1+n))]	Nonprimes of form 4*p + (p mod 4), p prime.
+A080225.P3972253355863549371	conjectured	30240	3	2	own formula	∑{d}[n+1, val(A000203(#), 2*#)]	Number of perfect divisors of n.
+A081672.P4891467764290445925	conjectured	5039	116476794426...737427320832 (1518 digits)	776511962843...491618213888 (1517 digits)	own formula	A027306(n)*A036453(n+1)	Expansion of exp(2x) - exp(0) + BesselI_0(2x).
+A081691.P12019189109577005136	conjectured	514	536312317197...596024336906 (155 digits)	536312317197...596024336905 (155 digits)	own formula	2^n+comp[comp[2^n]+2^n-3]-1	From P-positions in a certain game.
+A082998.P15516512680143588984	conjectured	30030	11535	11534	own formula	∑[A038189(∑{e}[∏{p}[n+1, #], #])]	a(n) = card{ x <= n : omega(x) = 3 }.
+A084054.P2245921812110544947	conjectured	200	0	1	through A056142	A056142(∑[log2(gcd(2, n))])%5	5*n digit-reversed mod 5.
+A084904.P13017527194093772810	conjectured	110	1	0	own formula	A003417(n²)%A083911(A028310(n))	Number of places to insert a division operator in the decimal string of n such that an integer results.
+A085270.P372733221411449555	conjectured	192	309	308	own formula	round(log(A005053(n)))	Integer part of the conversion from miles to kilometers.
+A088519.P640788755625914234	conjectured	122	11	10	own formula	A003056(A054404(n+1)+A001650(n+1))	2-Golomb's sequence G(n,2): earliest positive increasing sequence starting with (1,2) and satisfying "length of n-th run = n-th partial sum".
+A091194.P8566147046527148789	conjectured	27720	6863	6862	own formula	∑[round(A001065(n+1)/(2*n+3))]	Number of abundant numbers <= n.
+A093421.P16990172732608459439	conjectured	117	17	1	own formula	gcd(or(1, A121757(n)), A061885(n))	Triangle read by rows: T(n,k) is the denominator of f(n, k) = (Product_{i = 0..k-1} (n-i))/(Sum_{i = 1..k} i) for 1 <= k <= n.
+A093882.P1171904797105100978	conjectured	100	18	20	through A053392	A053392(A118759(n))%23	Sum of all the numbers formed by deleting one digit from n.
+A094042.P7355510371815584698	conjectured	969	1841	1840	own formula	A059995(A008601(n+1)-1)	Beatty sequence for e^Pi - Pi^e - i^i.
+A094404.P9489888441643309865	conjectured	125	3	1	own formula	gcd(2*(n+1)-∏{e}[n+1, #+1], ∏{p}[n+1, gcd(n+1, #²)]-n)	Numerators of low-water marks of mu(n)/n, where mu(n) is A002034.
+A095827.P14158741151086181023	conjectured	110	3	2	own formula	ceil((∑[1-gcd(11, ∏{d}[n, #])]+n)/9)	a(n) is the smallest k such that ((A007953)^k)(9n)=9.
+A096007.P246349866642765926	conjectured	239	17	3	own formula	A020639((A014430(n)+1)%A046092(n+1))	Triangle read by rows: T(n,k) = smallest prime factor of binomial(n,k), 1 <= k <= n-1.
+A096309.P9008787317947722572	conjectured	12960	2	3	through A185102	A185102(2+abs(1-n))	a(1)=1; for n > 1, a(n) is the number of levels in the "stacked" prime number factorization of n (prime number factorization of the exponents if necessary and so on ...).
+A098378.P9870539852526309346	conjectured	200	1	2	own formula	∑{digits}[n+1, round(atan(#))]	Number of characters needed to write number n in the traditional Ethiopic (Geez) number system.
+A099248.P4851318578790112045	conjectured	16088	32775	32769	own formula	lt[A099246(n)!, n]	Numbers such that length in binary representation and number of ones have a common divisor greater than 1.
+A101436.P10970842694425354025	conjectured	65536	1	0	own formula	val(A049599(1+n), 3)	Number of exponents in prime factorization of n which are primes.
+A102863.P2834800080419007062	conjectured	14941	2	1	own formula	ceil(A105783(1+n)/7)	a(n)=1 if at least one of the first n primes is a divisor of the sum of the first n primes; otherwise a(n)=0.
+A103131.P5239793970225112123	conjectured	19683	1	-1	through A060594	A057427(n)-A136521(A060594(n+1))	The product of the residues in [1,n] relatively prime to n, taken modulo n.
+A103612.P10543445186733692250	conjectured	120	2	4	own formula	A001876(A104768(n))	Number of solutions to 5+B^2=p^2+q^2 with B=2n, p,q>0 and 2p^2<5+B^2.
+A104104.P9946615127034458137	conjectured	129	1	0	own formula	16%gcd(15, and(37, n))	a(1) = 1, if A(k) = sequence of first 2^(k-1) terms and if B(k) is A(k) with 0's and 1's exchanged, then A(k+1) = A(k)A(k) if a(k) = 0, A(k+1) = A(k)B(k) if a(k) = 1.
+A105561.P9613495167303290584	conjectured	30030	15	13	own formula	A052955(∑{e}[n+1, #]-∑{e}[n+1, #-1])	a(n) is the m-th prime, where m is the number of distinct prime factors of n (A001221), a(1) = 1.
+A108784.P1850805305780464283	conjectured	127	-1	1	own formula	A337004(A048896(n)+1)	Difference between A107757 and A107755.
+A109555.P16983294411619929337	conjectured	447	387853	30839	own formula	p?[A006005(n+1)-A255270(A003056(n))]	prime(k) for those k where floor(2*(((prime(k + 1) - prime(k))*PrimePi(k)) mod (8*k)) / k) = m with m = 0.
+A110471.P7323171471053994197	conjectured	132	1	0	own formula	abs(1-∑{e}[A087117(2*n+1), #])	Prime analog of Baum-Sweet sequence: a(n) = 1 if binary representation of n contains no block of consecutive zeros of exactly prime length; otherwise a(n) = 0.
+A110730.P17994355077922907004	conjectured	176	1	2	own formula	A090996(A043757(n+1))	Irregular triangle read by rows in which row n lists n 1's followed by (n-1) 2's followed by (n-3) 3's ... followed by 1 n.
+A111318.P8066523825878989134	conjectured	12663	50395	50383	own formula	eq[2, A038698(n+1)%4]+1	Numbers k such that 4 divides prime(1) + ... + prime(k).
+A112348.P17829197354053632207	conjectured	101	3	4	own formula	A178489(3*n+4)+C(A055640(n), 2)	Number of characters in the Chinese word for n.
+A112400.P2366853602604330834	conjectured	65536	1	0	own formula	∑{e}[n+1, A219009(#)]	a(n) = Sum_{p|n, p prime} mu(b(p,n)), where mu(k) = A008683(k) (the Moebius function) and p^b(p,n) is the highest power of the prime p dividing n.
+A114540.P17425760661350549232	conjectured	86	35	36	own formula	floor(A007587(n)/A005899(n))	Number of correct decimal digits given by the n-th convergent to the golden ratio.
+A114607.P8461475155530099092	conjectured	119	2	1	own formula	ceil(A114219(n)/12)	Start with 1 0 1 0 then add a one every time (e.g. 1 1 0 1 1 1 0 1 1 1 1 0 ...).
+A114643.P3385208476335884825	conjectured	19683	8	0	own formula	and(A050361(n+1), A063659(n+1))	Number of real primitive Dirichlet characters modulo n.
+A117768.P14671149105729955350	conjectured	157	4	5	own formula	Δ[A184741(2*(n+3))]	Number of Lucas numbers with n digits.
+A117806.P16597823138856235406	conjectured	120	11	10	own formula	a(A083920(A083920(n)+1))+1 with a(0)=1	n appears {a(1) + a(2) + ... + a(n-1)} times (with a(1) = 1).
+A117939.P7458379872733415547	conjectured	378	4	2	own formula	A049347(A014473(n))*A059151(A025581(n))	Triangle related to powers of 3 partitions of n.
+A118759.P5411898151704407720	conjectured	101	190	172	own formula	A056279(A138902(n))+n	A118757(A118757(n)).
+A122415.P16839992297758686135	conjectured	452	1	0	own formula	val(A077478(comp[∑[n]]+1)+1, 3)	Triangle T(n,k) for 1 < k < n read by rows, where T(n,k) = 1 if gcd(n,k) is prime, 0 otherwise.
+A125070.P10041483971528832156	conjectured	65536	2	1	own formula	∑{e}[n+1, A167746(#)]	a(n) = number of nonzero exponents in the prime factorization of n which are not primes.
+A125089.P13620196273720681044	conjectured	909	1	2	own formula	floor(7/log(sqrt(n)+3))	First nonzero digit of solution to log_n(z) = -z, where log_n stands for the base-n logarithm.
+A126068.P1244538512425352377	conjectured	5039	247715049495...168841715088 (2398 digits)	149072974536...458765838674 (2399 digits)	through A007971	and(-2, A007971(n))	Expansion of 1 - x - sqrt(1 - 2*x - 3*x^2) in powers of x.
+A130734.P17083660106069136315	conjectured	102	107	106	through A118759	A083920(n)+A003056(A118759(n))	List of numbers of cents you can have in US coins without having change for a dollar.
+A130897.P4414594187265955759	conjectured	570	12976	12960	through A096309	eq[3, A096309(n+1)]+1	Numbers that are not exponentially squarefree.
+A131853.P6901481179883769974	conjectured	5207	69905	70220	own formula	∩[A378624(n+1), A008587(n)]	Numbers m such that z(m)=(0,0) with z as defined in A131851.
+A131856.P1766368326207610902	conjectured	4150	69907	70212	own formula	∩[A131857(n+1), A016873(n)]	Numbers m such that z(m)=(0,1) with z as defined in A131851.
+A137412.P15505446152071389337	conjectured	257	1	-1	own formula	A065359(xor(60, n))	a(1)=0. If a(m) is odd, then a(2^(m-1)+k) = a(k)-1, for all k where 1<=k<=2^(m-1). If a(m) is even, then a(2^(m-1)+k) = a(k)+1, for all k where 1<=k<=2^(m-1).
+A137722.P17024351306885822110	conjectured	1870	1175	1174	own formula	∑[col(A287170(1+n))]	Number of numbers not greater than n with exactly one prime gap in their factorization.
+A138045.P1304993605100325034	conjectured	995	10	0	own formula	A032741(A181105(n+1))%A002260(n+1)*A002260(n+1)	Triangle read by rows: largest proper divisor of n as a table, ones excluded.
+A138707.P8159678905172979768	conjectured	110	8	4	own formula	A046951(A214587(1+n)²)	Number of divisors of n that are also divisors of some d(k)*10^k, where n=Sum(d(k)*10^k).
+A140369.P7518629714154131444	conjectured	26196	823569	823543	own formula	filter[A063233(2*(n+1)), A354108(#)]	Composites of the form 26k + 19.
+A141545.P10467952662609606234	conjectured	2393	127878	127744	own formula	∩[A036456(n+1), A274557(n+1)]	Numbers k whose abundance is 12: sigma(k) - 2*k = 12.
+A144610.P498494235306582706	conjectured	144	0	1	own formula	Δ[floor(19*n/26)]	Sturmian word of slope e.
+A147648.P4961228732914761023	conjectured	65536	5	6	own formula	round(log2(A284389(val(3*n-(n-2), 2))))	Number of distinct even superperfect numbers dividing n.
+A152810.P13934869835222671343	conjectured	1107	5483	5461	own formula	eq[A059620(2*n+1)+A005536(2*n+1), A005536(2*n)]	Let the binary expansion of n be n = Sum_{k} 2^{r_k}, let e(n) be the number of r_k's that are even, o(n) the number that are odd; sequence gives odd n such that e(n) > o(n) and e(n)-o(n) == 1 or 2 (mod 6).
+A154523.P5169565813020871075	conjectured	3776	12254	12253	through A060420	eq[A054054(n+1), A060420(n+1)]+1	Numbers k such that the smallest decimal digit of k equals the smallest decimal digit of prime(k).
+A156230.P15120758723942565746	conjectured	109	3	12	own formula	∑{digits}[∑[val(n+1, 10)+10], #]	Sum of the products of the digits of n and the positions of the digits m in n starting from the last digit.
+A156260.P15174732902167780730	conjectured	4620	2	1	own formula	ceil(∏{e}[n+1, 2/#^4])	Row sums of A156254.
+A156756.P14913388442259504804	conjectured	876	11171	11161	own formula	p?[lcm(n, A088705(A003132(n)))]	Primes not containing exactly two odd digits.
+A157831.P12467210108098752779	conjectured	200	4	3	own formula	val(1+n, 40)+3	3's and 4's in Gijswijt's sequence (A090822).
+A158919.P16021391672900457333	conjectured	17161	31563	31564	own formula	floor((15/8+4)*n/7)+n	Beatty sequence for the tribonacci constant tau (A058265): a(n) = floor(n*tau).
+A159200.P5098195363078797177	conjectured	313	0	1	own formula	∑{d}[or(1, n), n²%#]	Decimal expansion of Sum_{k >= 1} (1/(10^(4*k + 2) - 1)) - (1/(10^(2*k + 1) - 1)), negated.
+A160455.P8880904531920314958	conjectured	759	1286570	1733043675	own formula	A005044(C(n+4, 2))%Δ[n²²]	Number of triangles that can be built from rods with lengths 1,2,...,n by using and concatenating all rods.
+A161916.P11803186910963593220	conjectured	254	1	2	own formula	dr(or(38, Δ[val(n+1, 2)]))	The smallest k > 0 such that A010060(n+k)=A010060(n).
+A162643.P6606291561920249230	conjectured	10223	32768	32769	through A360723	∪[A038109(n+1), A360723(n+1)]	Numbers whose number of divisors is not a power of 2.
+A163100.P13228356786959372775	conjectured	200	1	7	own formula	filter[A147861(1+n), A022932(#)]	Triangle giving positive values of A147861.
+A166234.P18016884847511072532	conjectured	65536	1	0	own formula	∏{e}[n+1, A219009(#)]	The inverse of the constant 1 function under the exponential convolution (also called the exponential Möbius function).
+A167230.P5888916816016660041	conjectured	120	5	15	own formula	5%(A093658(1+n)+1)	The matrix exponential of Sierpiński's triangle (A047999) scaled by exp(-1).
+A168055.P15791623395348376297	conjectured	5039	223609461804...188148758011 (2399 digits)	149072974536...458765838674 (2399 digits)	own formula	A036453(n+1)*A168049(n)	Expansion of 2 - x - sqrt(1-2x-3x^2).
+A168058.P10626882976958940193	conjectured	5039	-223609461804...188148758009 (2399 digits)	-149072974536...458765838674 (2399 digits)	through A168055	xor(1, 1-A168055(n))	Expansion of x + sqrt(1-2x-3x^2).
+A168638.P11199017834180904336	conjectured	22707	30030	30031	own formula	lt[1, and(2, A001221(n+1))]+1	Number of distinct prime divisors of n is 2 or 3.
+A169894.P10373684678199886542	conjectured	5060	100	0	own formula	A002024(n+1)-gcd(11, A022166(n))	Table of carryless sums i + j, i>=0, j>=0, read by antidiagonals.
+A173474.P15967550455567827086	conjectured	4712	4713	4714	own formula	round(acot((n+9)/A297469(3*n))+n)	Numbers n such that n*2^n + 1 is not prime.
+A173667.P1180978088914052584	conjectured	110	0	2	own formula	A004216(n+1)-A199560(n)%A055642(n)	Number of real zeros of the polynomial whose coefficients are the decimal expansion of n.
+A174852.P9332735036458002118	conjectured	277	0	1	own formula	A010051(A144515(n)+1)	Triangle T(n,k) read by rows. T(1,1)=1, n>1 T(n,1)=A049240, k>1 T(n,k)=A051731.
+A177895.P16336607388393552249	conjectured	100	10	1	own formula	A059995(n)+A010879(A056142(n))	Trace of the square matrix whose rows are the cyclic permutations of the digits of n.
+A179941.P10165421184791566737	conjectured	202	2	0	own formula	A000005(n+1)-A000038(A096582(n+1))	Number of times n appears in a 100 X 100 multiplication table.
+A181101.P6373251557833758638	conjectured	106	1	0	own formula	ceil(A181105(n+1)/A000466(n))	Triangle T(n,k) read by rows. T(1,1)=-1, n>1: If n/k=A020639(n) then 1 else 0.
+A181116.P15134325695680604966	conjectured	121	7	35	own formula	∏{e}[A085383(n+1), #-1]	Triangle T(n,k) read by rows. T(n,k) = A046643(A126988).
+A181117.P15186627786285178666	conjectured	121	30	128	own formula	∏{e}[A085383(n+1), A271342(#)]	Triangle T(n,k) read by rows. T(n,k) = A046644(A126988).
+A184429.P5122746667245986841	conjectured	117	137	136	own formula	A135665(A315303(n)+1)+1+n	Lower s-Wythoff sequence of A184429 (quarter-squares). Complement of A184430.
+A184431.P12849044017549371650	conjectured	128	136	137	own formula	comp[A109900(n)+A042965(n+1)]	Lower s-Wythoff sequence, where s=A184431 (eighth-cubes). Complement of A184432.
+A185102.P5514190276231050090	conjectured	12960	2	3	own formula	a(A157754(n+1)-1)+1 with a(0)=0	a(n) is the recursion depth of repeatedly factoring n and then the exponents in its prime product factorization, until 1 is reached.
+A186344.P13127479561183145684	conjectured	1025	1749	1750	through A186345	comp[A186345(1+n)-1]+1	Adjusted joint rank sequence of (f(i)) and (g(j)) with f(i) after g(j) when f(i)=g(j), where f and g are the pentagonal numbers and the octagonal numbers. Complement of A186345.
+A186345.P12100612166486790659	conjectured	725	1750	1749	own formula	A186343(n+1)-A036987(A186349(n+1))	Adjusted joint rank sequence of (f(i)) and (g(j)) with f(i) after g(j) when f(i)=g(j), where f and g are the pentagonal numbers and the octagonal numbers. Complement of A186344.
+A190592.P2630804836505561271	conditional	6561	-8	1	through A054055	A054055(A007089(n))	Maximum digit in the base-3 expansion of n.
+A191228.P7558607639382217669	conjectured	109	13	12	own formula	A107347(∑[C(2, ∑{e}[n+1, #+1])])	Greatest Ramanujan prime index less than x, eta(x).
+A194640.P6304836416132754197	conjectured	146	93	92	own formula	A002260(A046691(n+3))-A062276(n+3)	Smallest image size for which the number of endofunctions (functions f:{1,2,...,n}->{1,2,...,n}) is a maximum.
+A197774.P7293058079391513794	conjectured	2097152	-1	0	own formula	∏{e}[n+1, A008683(3*A164455(#+4))]	Suppose n has prime factorization n = p1^a1 * p2^a2 * ... * pk^ak. Then a(n) = (-1)^(n1 + n2 + ... + nk) if all the ai are ni^2 and a(n) = 0 otherwise.
+A203640.P11471034263871899350	conjectured	208	1	2	own formula	A046951(A046951(57*n+1)^A046951(n+1)+1)	Length of the cycle reached for the map x->A203639(x), starting at n.
+A206245.P3707207278545082165	conjectured	111	11	12	own formula	∑[1-A011582(n²)]	Number of partitions of n into repunit powers, cf. A083278.
+A206715.P389971887707743718	conjectured	5206	69905	70220	through A131853	A131853(2+n)	Numbers matched to polynomials divisible by x^2+1.
+A207328.P8721381619634705548	conjectured	279	3	5	own formula	∑{p}[A057335(n), A097807(#)]	Nonlinearities of 4-variable Boolean functions ordered lexicographically.
+A207676.P1860184903875247083	conjectured	23	0	2	through A207328	A207328(2*∑[and(n, -n)²]+n)/2	Nonlinearities of 3-variable Boolean functions ordered lexicographically.
+A210436.P6534242684051334087	conjectured	302	235	236	own formula	∑[2-A131534(∑[ceil(n/3)])]	Number of digits in 6^n.
+A213408.P6728982217744308874	conjectured	215	2	5	own formula	filter[A002654(n+1), A011558(#)]	Sequence A002654 with the zero terms omitted.
+A215480.P17421984776920031326	conjectured	30030	1	0	through A105561	val(A105561(n+1), 3)	Characteristic function of numbers n with exactly two distinct prime factors.
+A216556.P12733436733351408315	conjectured	10	2	21	own formula, and A053392	A053392(A051022(n)+10)	Concatenate decimal digits of n, each increased by 1.
+A220845.P8984985348655858850	conjectured	122	62	63	own formula	∑[val(41+n, 3)]	Sum of exclusive heights of complete 3-ary trees on n nodes.
+A224516.P10263178331303486740	conjectured	15561	224	256	own formula	A002487(A060839(1+n))*A034444(n+1)	Number of solutions to x^4 - x == 0 (mod n).
+A227981.P14584001994796265052	conjectured	119	121	122	through A323048	A323048(n+1)+A255270(A008621(n))	Numbers n such that sigma(n-1) - sigma(n+1) < sigma(n); where sigma(n) = A000203(n) = sum of the divisors of n.
+A240975.P18124287489013526821	conjectured	129	9	3	own formula	∑{e}[(n+1)^3-1, gcd(7, #)]	The number of distinct prime factors of n^3-1.
+A242082.P757020989962679087	conjectured	143	2	0	own formula	A159917(lt[2, (n-and(n, 3*n))/2])	Nim sequence of game on n counters whose legal moves are removing some number of counters in A027941.
+A243989.P1777296717087840605	conjectured	233	366	365	own formula	ogf((1+2x+x^2+2x^3+x^4+2x^5+2x^6-x^13+x^14)/(1-x-x^7+x^8))	Rounded down ratio of a lune area and a unit circle one, the lune is bounded by two unit circles whose centers are separated by a distance 1/n.
+A244158.P16181830196420561079	conjectured	169	25	26	own formula	A028897(n)+A027870(A000196(n))	If n = Sum c_i * 10^i then a(n) = Sum c_i * Cat(i+1), where Cat(k) = A000108(k).
+A244741.P4318009301390436834	conjectured	14779	59049	59054	own formula	∪[A049509(n+1), A016817(n)]	Numbers k such that (prime(k) mod 5) == 2 (mod 3).
+A245196.P10632712264817359951	conjectured	107	1	0	own formula	∑{e}[A090996(A322015(n)), #]	Write n>=1 as either n=2^k-2^r with 0 <= r <= k-1, in which case a(2^k-2^r)=wt(k-r-1), or as n=2^k-2^r+j with 2 <= r <= k-1, 1 <= j < 2^r-1, in which case a(2^k-2^r+j)=a(j)*wt(k-r-1) (where wt(i) = A000120(i)).
+A245574.P5854510550737387433	conjectured	101	2	3	own formula	lcm(ceil(n/98), A057536(n))	Minimal coin changing sequence for denominations 1, 2, 5, 10, 20 and 50 cents.
+A246410.P11643950596936545398	conjectured	26082	52162	52163	own formula	A246404(n+7)-11	Positive integers k satisfying csc(k) < csc(k+1).
+A246413.P8427678712717733605	conjectured	26081	52163	52162	own formula	A246407(n+7)-11	Positive integers k satisfying csc(k) > csc(k+1).
+A246414.P8392572628755399728	conjectured	24906	52162	52163	through A246410	∩[A246410(n+1), A246413(n+1)-1]	Positive integers k satisfying csc(k) < csc(k+1) > csc(k+2).
+A246442.P6002161064497421734	conjectured	9405	52165	52162	own formula	lt[tan(n), cot(12)]	Nonnegative integers k satisfying cos(k)*sin(k+1) < 0.
+A248148.P7165153425241530343	conjectured	117	95	94	own formula	A172471(∑[A186512(1+n)])-n	Least k such that r - sum{1/Binomial[2h, h], h = 0..k} < 1/3^n, where r = 1/3 + 2*Pi/Sqrt(243).
+A248909.P15195140989030119244	conjectured	16807	2401	16807	own formula	gcd(A170824(n+1)²², A000217(n))	Completely multiplicative with a(p) = p if p = 6k+1 and a(p) = 1 otherwise.
+A249031.P16270301347754154022	conjectured	20480	25612	25600	own formula	∑[gcd(2-∑[n+1], A324468(n+1))]	The non-anti-Fibonacci numbers: numbers not in A075326.
+A257020.P12343170561729900275	conjectured	1226	2404	2400	own formula	eq[2, A001285(A055087(A055087(n)))]	Numbers whose quarter-square representation consists of three terms.
+A257587.P10109054207891543842	conjectured	100	-90	1	own formula	(A088133(A056142(n))-A076314(n))*A076314(n)	If n = abcd... in decimal, a(n) = a^2 - b^2 + c^2 - d^2 + ...
+A257588.P11449220104297714209	conjectured	100	90	1	own formula	abs(A257587(n))	If n = abcd... in decimal, a(n) = |a^2 - b^2 + c^2 - d^2 + ...|.
+A260401.P2046318254898871270	conjectured	5590	8193	8192	own formula	record[n+1-A112604(xor(n, n+1))]	Positions of 1 in the infinite palindromic word at A259599.
+A261585.P11836447509843759423	conjectured	333	40	39	own formula	A204551(A011862(4+n)-n)	Number of sexagesimal digits of Fibonacci numbers in base-60 representation.
+A262190.P3788746363000541119	conjectured	1021	4	3	own formula	A055640(∑{digits}[n, floor(γ^#)]+10*n)	Number of distinct palindromes contained as substrings in the decimal representation of n.
+A267115.P12193593330384661215	conjectured	864	0	1	through A329615	A329615(A238745(1+n))	Bitwise-AND of the exponents of primes in the prime factorization of n, a(1) = 0.
+A272334.P15546602444507919957	conjectured	364	1	1093	own formula	A000188(2*A087966(n+1))	Square root of the largest square dividing 2^n - 1.
+A274685.P1074266660649065575	conjectured	9821	58564	58569	own formula	filter[A274397(n+1), A379952(#)]	Odd numbers n such that sigma(n) is divisible by 5.
+A276090.P6791826420892158713	conjectured	120	0	6	own formula	A133872(n*(n-2)+2)+and(6, A002264(n))	Left inverse of A276089: For n = sum_{i=1..} d(i)*i! (with each d(i) <= i), a(n) = sum_{j=1..} d(2j-1)*j!.
+A276502.P7574615369732608876	conjectured	111	6	3	own formula	A055642(n+1)*a(floor(sqrt(n))-1) with a(0)=1	Least k > 0 such that A045876(n) divides A045876(n*10^k).
+A276806.P17812229135786942267	conjectured	32768	5	4	own formula	A334097((A001222(n+1)+n)%(n+1)+1)	Height of the shortest binary factorization tree of n.
+A277089.P722410149476924486	conjectured	44	5383976035599672793	5383976035599672794	own formula	ogf((6-3x-x^2-2x^3+x^4+3x^5-5x^6)/(1-3x+x^2+x^4-2x^6+2x^7))	Pisot sequences L(6,15), S(6,15).
+A277149.P7769864639982086180	conjectured	116	1	2	own formula	A197879(A001954(2*13*n))	Lexicographically least sequence of nonnegative integers that avoids 9/5-powers.
+A277161.P6226237887953159833	conjectured	164	0	1	own formula	val(A000027(A018227(n+1)), 11)	Lexicographically least sequence of nonnegative integers that avoids 15/8-powers.
+A282622.P11673872232935592026	conjectured	310	4	3	own formula	val(A025547(n+4), 5)	Number of digits of the representation of n in the alternating sexagesimal-decimal number system.
+A284066.P17499782741659184884	conjectured	441	44444	55555	own formula	eq[5, val(A348783(n), 5)]	Numbers whose smallest decimal digit is 5.
+A286683.P11327338289831238682	conjectured	662	13440	13444	own formula	eq[A007814(n+1), A318874(n+1)]+1	Even numbers k such that the number of odd divisors of k is equal to the 2-adic valuation of k.
+A287957.P9450790223427472973	conjectured	175	2	4	own formula	gcd(A000217(A132411(n)), A003989(n+1))	Table read by antidiagonals: T(n, k) = greatest common recursive divisor of n and k; n > 0 and k > 0.
+A289615.P7136354491060648403	conjectured	6318	733674652734...612211369683 (3798 digits)	733674652734...612211369682 (3798 digits)	own formula	or(char[A055228(n)], A246604(n))	A246604 (Catalan(n)-n) with initial terms 1,0,0,2 changed to 1,1,1,3.
+A289653.P2412720852614133700	conjectured	6319	733674652734...612211375999 (3798 digits)	733674652734...612211375998 (3798 digits)	through A289615	A289615(n)+A289207(n)	Catalan numbers - 2 (A120304) with first four terms changed to 1,1,1,4.
+A292579.P17031232321652646943	conjectured	10000	6000	3600	own formula	n-floor(n/100)*40	Inverse to A055643: Consider n as a number written in base 60, using 2 decimal digits for each base-60 digit (which we allow to be in the range 0 .. 99), and write n in base 10.
+A292987.P9850565851364099735	conjectured	115	181	180	own formula	A121381(n)-a(n-1) with a(0)=1	Beatty sequence of the real root of x^5 - x^4 - x^2 - 1; complement of A292988.
+A293483.P17008692828281999765	conjectured	19683	2	2187	through A046073	gcd(A046073(n+1), A087692(n+1))	The number of 6th powers in the multiplicative group modulo n.
+A297041.P7134337912978698647	conjectured	183	2	1	own formula	∑[val(A020639(A066638(n+1)), 13)]	Number of pieces in the list d(m), d(m-1), ..., d(0) of base-13 digits of n; see Comments.
+A297776.P5662401962825688923	conjectured	521	2	3	own formula	and(A027180(n), A043535(n+1))	Number of distinct runs in base-8 digits of n.
+A299406.P8238548289642788011	conjectured	8388608	-1	0	own formula	∏{e}[1+n, A000484(#)]	Dirichlet g.f.: Sum_{n>0} a(n)/n^s = (zeta(s)*zeta(6*s))/(zeta(2*s)*zeta(3*s)).
+A300909.P2995045380170496346	conjectured	262144	135441	69905	through A374016	∑{d}[1+n, #*A374016(#)]	Sum of 4th powers dividing n.
+A300915.P2814181824402378078	conditional	19683	677830887554	3389154437772	through A060594	A000056(n+1)/A060594(n+1)	Order of the group PSL(2,Z_n).
+A303591.P2304558505010053778	conjectured	380	1	0	own formula	Δ[floor((n+1)*γ^ϕ)]	a(n) = 0 if n in A303589, 1 if n is in A303590.
+A307848.P12640290595922898816	conjectured	65536	4	2	own formula	∏{e}[n+1, A286324(#)]	The number of exponential infinitary divisors of n.
+A308993.P18444456858046890751	conjectured	512	2	8	own formula	A066990(A057521(n+1)*A071974(n+1))	Multiplicative with a(p) = 1 and a(p^e) = p^a(e) for any e > 1 and prime number p.
+A318671.P7199009446582723832	conjectured	128	58252	-3	own formula	A010751(A105968(C(val(n+1, 2), 5)))	Numerators of the sequence whose Dirichlet convolution with itself yields A049599, number of (1+e)-divisors of n.
+A319442.P11992192506322077877	conjectured	16807	30	36	through A248909	A002265(A054584(n+1)*A054584(A248909(n+1)))	Number of divisors of n over the Eisenstein integers.
+A319690.P15193509791341029355	conjectured	16807	2	1	through A343430	lcm(A010892(n), A061142(A343430(n+1)))	Fully multiplicative with a(p^e) = (p mod 3)^e.
+A319691.P16855775556601924743	conditional	16807	0	1	through A319690	A319690(n+1)%2	a(n) = 1 if n is either 1 or divisible only by primes congruent to 1 mod 3, 0 otherwise.
+A319710.P1303625166111109778	conjectured	16384	2	1	own formula	A056924(or(1, A067029(n+1)))	a(n) = 1 if n is divisible by the square of its smallest prime factor, 0 otherwise.
+A319951.P1222084147885741169	conjectured	110	19	20	own formula	floor(n^sin(59))	Take Golomb's sequence A001462 and extend all the runs by 1; prepend an initial 0.
+A320006.P8615007175536359715	conjectured	131072	1	0	own formula	char[and(n, -35)]	a(n) = 1 if n encodes a nonnegative combinatorial game (in a style of A106486), otherwise 0; Characteristic function of A126001.
+A320065.P10804250572307599739	conjectured	237	6	5	own formula	A244160(∑[A267708(n)])	a(n) is the smallest integer i such that binomial(2i,i) > n.
+A321536.P785688843830008010	conjectured	100	110000	11000	own formula	A106612(A338754(n)-n)+n	Write n in base 10, lengthen all the runs of successive identical digits by 1.
+A322001.P3183650715240148903	conjectured	169	26	27	through A244158	A244158(n)+A059995(A059995(n))	Digits of n interpreted in factorial base: a(Sum d_k*10^k) = Sum d_k*k!
+A323048.P11595341694664684331	conjectured	119	119	120	own formula	floor(n/71+n)	Sums of no more than two 5-smooth numbers.
+A323152.P7259916611391870285	conjectured	30240	0	1	own formula	row(C(2, lcm(n+1, ∑{d}[n+1, #]-(1+n))/(n+1)))	a(n) = 1 if sigma(n) is divisible by all proper divisors of n, 0 otherwise.
+A324519.P16399017913108924069	conjectured	2529	16810	16807	own formula	eq[A046660(n+1), A117365(n+1)]+1	Numbers > 1 where the minimum prime index equals the number of prime factors minus the number of distinct prime factors.
+A327008.P7042617821927860861	conjectured	177	9	10	own formula	A029837(∑[A246017(A055941(n+3))])	a(n) = number of iterations of f(x)=floor((x^2+n^2)/(2x)) starting at x=n^2 to reach the value n.
+A327138.P2994845938493488773	conjectured	13076	26083	26081	own formula	lt[1, tan(n+6)²]	Numbers k such that cos(2k) < cos(2k+2).
+A327730.P1577413118058245570	conditional	19683	10	2	through A060594	A060594(2*(n+1))	a(n) = A060594(2n).
+A329615.P10117181717344935644	conjectured	108	0	1	own formula	A008480(n+1)%A178815(n+1)*A071178(n+1)	Bitwise-AND of exponents of prime factors of A108951(n), where A108951 is fully multiplicative with a(prime(i)) = prime(i)# = Product_{i=1..i} A000040(i).
+A329623.P2700581365566601660	conditional	100	99	90	through A053392	abs(n-A053392(n))	The absolute value of the difference between n and A053392(n), the concatenation of the sums of every pair of consecutive digits of n.
+A329624.P13918444518196965224	conjectured	110	12	10	own formula	A000005(3^floor((1+n)/10))	Number of iterations of A329623 for starting value n before a repeated value appears, or -1 if this never happens.
+A329835.P3821811826878589495	conjectured	221	420	421	through A329836	comp[A329836(1+n)-1]+1	Beatty sequence for (9+sqrt(101))/10.
+A329836.P7981066104959167966	conjectured	200	421	420	own formula	round(log2(A010903(n)))	Beatty sequence for (11+sqrt(101))/10.
+A330112.P9514999970066696842	conjectured	1257	3480	3481	own formula	A233583(2*n+3)+A057362(A233583(2*n+3))	Beatty sequence for e^x, where 1/e^x + sech(x) = 1.
+A330113.P1312724032356736071	conjectured	2224	3481	3480	through A330112	comp[A330112(1+n)-1]+1	Beatty sequence for cosh(x), where 1/e^x + sech(x) = 1.
+A332732.P17493840999222546194	conditional	8388608	0	1	through A299406	∑{d}[n+1, A007427((n+1)/#)*A299406(#)]	Dirichlet g.f.: zeta(6*s) / (zeta(s) * zeta(2*s) * zeta(3*s)).
+A334097.P6572915185952668010	conjectured	15015	1	16	own formula	1+a(A159634(n+1)/2-1) with a(0)=0, a(1)=1	a(n) is the exponent of the eventual power of 2 reached when starting from n and using the map k -> k + k/p, where p can be any odd prime factor of k, for example, the largest.
+A341620.P4191397084300056986	conditional	30240	75	74	through A080225	A080224(n+1)+A080225(n+1)	Number of nondeficient divisors of n.
+A343430.P15037986344255415619	conditional	16807	7	1	through A248909	A038502(n+1)/A248909(n+1)	Part of n composed of prime factors of the form 3k-1.
+A343785.P5171936398951743688	conditional	16807	-1	1	through A343430	A008836(A343430(n+1))	a(n) is completely multiplicative with a(p^e) = (-1)^e if p == 2 (mod 3) and a(p^e) = 1 otherwise.
+A343794.P987061178062544182	conjectured	1355	5733	5724	own formula	A055034(A000040(n+28))	Numbers k > 0 such that 630*k + 315 is not an abundant number (A005101).
+A346418.P2093234214267519025	conjectured	420	2	3	own formula	gcd(A000040(A072505(n+1)), A000079(n))	a(n) is the exponent of the largest power of n that divides the least common multiple of {1,2,...,n} (A003418). a(1) = 1.
+A346953.P6218742127476784315	conjectured	6306	2	5	own formula	filter[A359288(2*(1+n)), A011558(#)]	a(n) is the number of divisors of A346950(n) ending with 3.
+A348264.P11437599824618656356	conjectured	260	0	1	own formula	and(A000034(A323024(n+1)), A000292(n))	a(n) is the number of iterations that n requires to reach a fixed point under the map x -> A348173(x).
+A348961.P8503093187257780372	conjectured	419	677	675	own formula	eq[1, A004736(A000190(n+1)²)]+1	Exponential harmonic (or e-harmonic) numbers of type 1: numbers k such that esigma(k) | k * d_e(k), where d_e(k) is the number of exponential divisors of k (A049419) and esigma(k) is their sum (A051377).
+A351219.P9079826895780793336	conjectured	262144	4180	4181	own formula	∏{e}[1+n, A185357(#)]	Multiplicative with a(p^e) = Fibonacci(e+1).
+A351544.P15377189541473253501	conjectured	26242	6561	19683	own formula	gcd(A045967(n+1)²², A000203(n+1))	a(n) is the largest unitary divisor of sigma(n) such that its every prime factor also divides A003961(n), where A003961 is fully multiplicative with a(p) = nextprime(p), and sigma is the sum of divisors function.
+A353625.P123800280512251556	conjectured	27000	2	1	own formula	floor(∑{e}[n+1, 1-1/#])	a(n) = 1 if n is divisible by the squares of two distinct primes, otherwise 0.
+A357605.P12774301018770567425	conjectured	2014	19704	19700	own formula	lt[2*n+5, A162296(n+1)]+1	Numbers k such that A162296(k) > 2*k.
+A358260.P17846008224269893161	conjectured	14400	8	16	own formula	gcd(8, ∏{e}[n+1, C(2*#, #)]/∏{e}[n+1, #%2+1])	a(n) is the number of infinitary square divisors of n.
+A358261.P13898711941004689551	conditional	14400	8	0	through A358260	A046951(n+1)-A358260(n+1)	a(n) is the number of noninfinitary square divisors of n.
+A358755.P6116751823785190623	conjectured	510510	1	0	own formula	(row(row(A053589(n+1))+1)+1)%2	a(n) = 1 if A053669(n) [the smallest prime not dividing n] is of the form 6m-1, otherwise a(n) = 0.
+A358817.P6080470734846673490	conjectured	5168	14177	14175	own formula	eq[A351656(n+1), A351656(n+2)]+1	Numbers k such that A046660(k) = A046660(k+1).
+A359411.P11879795316904517508	conjectured	16384	4	2	own formula	∏{e}[n+1, A092505(#)]	a(n) is the number of divisors of n that are both infinitary and exponential.
+A359834.P8118747049772739298	conjectured	8388608	0	1	through A332732	lcm(A209635(n+1), A332732(n+1))	Parity of Dirichlet inverse of A359832, where A359832(n) = 1 if the 2-adic valuation of n is either 0 or odd, otherwise 0.
+A360723.P6263523856395818707	conjectured	2356	32768	32784	own formula	lt[3, A080400(A329601(n+1))]+1	Numbers that have at least one exponent in their canonical prime factorization that is neither 2 nor of the form 2^k-1, k>=1.
+A361338.P12830044282010602030	conjectured	118	4	1	own formula	A122856(C(floor(n/2), 56))	Number of different single-digit numbers that can be reached from n by any permissible sequence of split-and-multiply operations.
+A361631.P4568243048912634249	conjectured	30030	2	1	through A215480	gcd(n, A215480(n+2)+1)	a(n) is the denominator of the median of the distinct prime factors of n.
+A365173.P15522318123142397590	conjectured	32768	9	10	own formula	∏{e}[1+n, A073425(#)]	The number of divisors d of n such that gcd(d, n/d) is an exponentially odd number (A268335).
+A365296.P1047666679631546324	conjectured	256	16	256	own formula	A007947(n+1)*A401425(A003557(n+1))	The smallest coreful infinitary divisor of n.
+A366075.P17740562275374970476	conditional	256	4	8	through A365296	A001222(A365296(n+1))	The number of primes dividing the smallest coreful infinitary divisor of n, counted with multiplicity.
+A367168.P4194664077427569742	conjectured	16384	16384	1	own formula	A367514(n+1)/A368167(A367514(n+1))	The largest unitary divisor of n that is a term of A138302.
+A367169.P16284324643910890837	conditional	16384	14	0	through A367168	A001222(A367168(n+1))	a(n) is the sum of the exponents in the prime factorization of n that are powers of 2.
+A368333.P4860013269317907848	conjectured	390625	15625	390625	own formula	gcd(A001014(A342007(n+1)), A184985(n+1))	The largest term of A054744 that divides n.
+A368701.P9028643918638500654	conjectured	11375	1	0	own formula	A353478(A353478(n+4)+A003415(n+1))	a(n) = 1 if n satisfies the arithmetic differential equation 2n" - n' - 4 = 0, otherwise 0. Cf. A003415.
+A369938.P4673845642050359564	conjectured	57307	65537	65536	own formula	eq[8, lcm(8, A051903(n+1))]+1	Numbers whose maximum exponent in their prime factorization is a power of 2.
+A370077.P3375388874869746190	conditional	16384	2	1	through A370078	2^A370078(n+1)	The product of exponents of the prime factorization of the largest unitary divisor of n that is a term of A138302.
+A370078.P13735597541800709398	conditional	16384	1	0	own formula	A007814(A005361(A367168(n+1)))	a(n) = log_2(A370077(n)).
+A370180.P11085315799731063641	conjectured	177147	59049	177147	own formula	gcd(n+1, A259364(n))	Size of the group Z_3*/(Z_3*)^n, where Z_3 is the ring of 3-adic integers.
+A372567.P13528077420289210032	conjectured	2308	148275	148225	own formula	filter[A372566(n+1), A324908(#)]	Odd numbers k such that k, sigma(k) and A003961(k) have a common divisor larger than 1, where A003961(n) is fully multiplicative function with a(prime(i)) = prime(i+1).
+A373474.P16106440629480878009	conjectured	19683	0	1	own formula	A369658(1+n)	a(n) = 1 if A001414(n) and A083345(n) are both multiples of 3, otherwise 0, where A001414 is fully additive with a(p) = p, and A083345 is the numerator of the fully additive function with a(p) = 1/p.
+A373475.P946616257811291269	conjectured	4186	19696	19683	through A373474	eq[1, A373474(n+1)]+1	Numbers k such that A001414(k) and A083345(k) are both multiples of 3, where A001414 is fully additive with a(p) = p, and A083345 is the numerator of the fully additive function with a(p) = 1/p.
+A373591.P16264058647901355878	conditional	16807	4	5	through A248909	A001222(A248909(n+1))	Number of primes congruent to 1 modulo 3 dividing n (with multiplicity).
+A374016.P9927166468113053347	conjectured	65536	2	1	own formula	∏{e}[n, val(#, 4)]	a(n) = 1 if n is a fourth power, else 0.
+A374093.P11725955277954229124	conjectured	121	3	1	own formula	C(A035187(A008574(n)), 2)	Number of solutions to n = x^2 + 3*x*y + y^2 with 0 < x < y.
+A374100.P4752939942100127846	conjectured	101	2	1	own formula	∑{p}[n, val(#²-1, 5)]	Number of solutions to n^2 = x^2 + 3*x*y + y^2 with 0 < x < y.
+A374327.P9816410102867330981	conditional	57307	1	16	through A369938	A051903(A369938(n+1))	The maximum exponent in the prime factorization of the numbers whose maximum exponent in their prime factorization is a power of 2.
+A374328.P3444564986248095601	conjectured	57307	5	4	own formula	A003056(filter[A051903(n+1), A209229(#)]-1)	The base-2 logarithm of the maximum exponent in the prime factorization of the numbers whose maximum exponent in their prime factorization is a power of 2.
+A375155.P2900107506833668113	conjectured	2553	250501684065...226630033407 (771 digits)	22860	own formula	74*2^(n+1)-1	a(n) = 2*a(n-1) + 1 for a(n-1) not prime, otherwise a(n) = prime(n) - 1; with a(1) = 147.
+A377191.P879041017635496977	conjectured	101	1	0	through A040115	col(A043562(n))	Smallest number of digits that must be changed in n to obtain a palindrome (without changing the first digit to 0).
+A379958.P5255491644438947746	conjectured	44100	2	1	own formula	floor(∑{e}[n+1, ceil(atan(#))]/4)	a(n) = 1 if n has more semiprime divisors than distinct prime factors, otherwise 0.
+A383960.P12625858686405319927	conjectured	65536	4	2	own formula	∑{e}[1+n, A286324(#)]	The number of prime powers p^e having the property that e is an infinitary divisor of the p-adic valuation of n.
+A384231.P10287591200021798730	conjectured	156	1	7	own formula	gcd(A062878(n), A087133(n+1))	Index of the largest odd noncomposite divisor in the list of divisors of n.
+A384915.P5316216616895226028	conjectured	375	4	3	through A384916	∑{d}[n+1, A359552(#)*A384916((n+1)/#)]	The number of unordered factorizations of n into powers of primes of the form p^e where p is prime and 0 <= e <= p (A074583).
+A384916.P9309222834282099284	conjectured	375	4	3	own formula	A056626(9*A000265(3*(n+1)))	The number of unordered factorizations of n into powers of primes of the form p^e where p is prime and 0 <= e < p.
+A385379.P14406378956787540873	conjectured	16384	3	4	own formula	∑{e}[n+1, A029835(#)]	The maximum possible number of distinct composite prime powers (A246547) in the factorization of n into prime powers.
+A386803.P4742083228395341026	conjectured	1244	1296	1297	own formula	lt[0, A189023(n+1)+1]+1	Numbers without an exponent 4 in their prime factorization.
+A388972.P1578162226267152276	conjectured	62782	65536	65537	own formula	eq[1, gcd(3, A049419(n+1))]+1	Numbers whose number of exponential divisors is a power of 2.
+A388973.P2955072861727697620	conditional	62782	5	1	through A388972	A049419(A388972(n+1))	The number of exponential divisors of the numbers whose number of exponential divisors is a power of 2.
+A389091.P14868467851524757618	conjectured	102	5	9	own formula	A000030(n)+A217657(A051022(n))²	Sum over i of the i-th digit of n raised to the i-th power.
+A389451.P10010193522660064856	conditional	78125	5	1	through A389452	A000203(n+1)/A389452(n+1)	Sum of divisors of the largest unitary divisor of n that is a term in A048103 (not divisible by p^p for any prime p).
+A389452.P7190933755538774917	conditional	390625	19531	488281	through A368333	A000203(A368333(n+1))	Sum of the divisors of the largest p-full divisor of n (a term of A054744 that divides n).
+A394792.P12795313550532936334	conjectured	10395	94	93	own formula	∑[A316864(∑{d}[1+n, #%2])]	Number of positive integers <= n with exactly three odd divisors.
+A401423.P862875318019210488	conditional	256	4	8	through A365296	A005361(A365296(n+1))	The number of coreful divisors of the smallest coreful infinitary divisor of n.
+A401425.P10919295985849016461	conjectured	128	8	128	own formula	A053165((n+1)*A350388(n+1))	The largest infinitary divisor of n whose number of divisors is a power of 2.
